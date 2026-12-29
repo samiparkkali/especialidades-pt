@@ -176,7 +176,7 @@ function App() {
 
       <footer className="site-footer">
         {t.app.footerPrefix(new Date().getFullYear())}{' '}
-        <a href="https://parkkali-website.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <a href="https://samiparkkali.pages.dev/" target="_blank" rel="noopener noreferrer">
           {t.app.footerAuthor}
         </a>
       </footer>
